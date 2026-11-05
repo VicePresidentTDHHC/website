@@ -98,7 +98,7 @@ SUMMARY:Deaf Senior Museum Tour — Brookshire's Wildlife Museum
 LOCATION:Brookshire's Wildlife Museum\, 6970 Arbor Ridge Dr.\, Tyler\,
   TX 75703
 DESCRIPTION:Free. Part of Deaf Senior Luncheon & Museum Tour (Humo at 
- 11:00 AM).
+11:00 AM).
 URL:https://tdhhc.org/services/events.html
 END:VEVENT
 BEGIN:VEVENT
@@ -196,13 +196,147 @@ DESCRIPTION:Entry $10. See flyer for details.
 URL:https://tdhhc.org/services/events.html
 END:VEVENT
 BEGIN:VEVENT
+UID:oct-tyler-deaf-chat@tdhhc.org
+DTSTAMP:20261001T120000Z
+DTSTART;TZID=America/Chicago:20261002T180000
+DTEND;TZID=America/Chicago:20261002T200000
+SUMMARY:Tyler Deaf Chat
+LOCATION:Pizza Ranch\, 4526 S Broadway Ave\, Tyler\, TX 75703
+DESCRIPTION:Hosted by East Texas Deaf Association. Questions: text Dap
+ hne Smith 903-571-3491.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
 UID:deaf-day-state-fair@tdhhc.org
 DTSTAMP:20260903T121042Z
 DTSTART;TZID=America/Chicago:20261003T100000
-DTEND;TZID=America/Chicago:20261003T170000
+DTEND;TZID=America/Chicago:20261003T230000
 SUMMARY:Deaf Day — East Texas State Fair
-LOCATION:204 Patton Lane\, Tyler\, TX
+LOCATION:East Texas State Fairgrounds\, 11315 State Highway 64 West /
+ 204 Patton Lane\, Tyler\, TX
 DESCRIPTION:See flyer for details. From TDHHC September 2026 newsletter.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oct-deaf-seniors-luncheon@tdhhc.org
+DTSTAMP:20261001T120000Z
+DTSTART;TZID=America/Chicago:20261008T100000
+DTEND;TZID=America/Chicago:20261008T130000
+SUMMARY:Deaf Seniors Luncheon
+LOCATION:Torchy's Taco\, 426 E SE Loop 323\, Tyler\, TX 75701
+DESCRIPTION:Free recreational dance activity at 10AM & 11AM at Dance N
+ Drill Studio (430 Donnybrook Ave) — beginner level. Lunch at 11AM
+ at Torchy's. RSVP to Elizabeth. From TDHHC October 2026 newsletter.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oct-longview-deaf-chat@tdhhc.org
+DTSTAMP:20261001T120000Z
+DTSTART;TZID=America/Chicago:20261009T180000
+DTEND;TZID=America/Chicago:20261009T200000
+SUMMARY:Longview Deaf Chat
+LOCATION:Dickie's BBQ\, 1903 West Loop 281\, Longview\, TX 75604
+DESCRIPTION:Hosted by East Texas Deaf Association. Questions: text Dap
+ hne Smith 903-571-3491.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oct-lindale-deaf-chat@tdhhc.org
+DTSTAMP:20261001T120000Z
+DTSTART;TZID=America/Chicago:20261016T180000
+DTEND;TZID=America/Chicago:20261016T200000
+SUMMARY:Lindale Deaf Chat
+LOCATION:Jucy's\, 8403 Declaration Rdg\, Tyler\, TX 75706
+DESCRIPTION:Hosted by East Texas Deaf Association. Questions: text Dap
+ hne Smith 903-571-3491.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oct-asl-games@tdhhc.org
+DTSTAMP:20261001T120000Z
+DTSTART;TZID=America/Chicago:20261020T180000
+DTEND;TZID=America/Chicago:20261020T210000
+SUMMARY:ASL Games (Longview)
+LOCATION:Three Suns Unlimited\, 2147 Gilmer Rd. #101\, Longview\, TX 75
+605
+DESCRIPTION:Free to come and play. From TDHHC October 2026 newsletter.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nov-tyler-deaf-chat@tdhhc.org
+DTSTAMP:20261101T120000Z
+DTSTART;TZID=America/Chicago:20261106T180000
+DTEND;TZID=America/Chicago:20261106T200000
+SUMMARY:Tyler Deaf Chat
+LOCATION:Daiquiris\, 713 W SW Loop 323 A\, Tyler\, TX 75701
+DESCRIPTION:Hosted by East Texas Deaf Association. Questions: text Dap
+ hne Smith 903-571-3491.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nov-friendsgiving@tdhhc.org
+DTSTAMP:20261101T120000Z
+DTSTART;TZID=America/Chicago:20261107T120000
+DTEND;TZID=America/Chicago:20261107T150000
+SUMMARY:Deaf Friendsgiving
+LOCATION:CBTX Baxter Event Center\, 112 N. Pecan St.\, Nacogdoches\, T
+X 75961
+DESCRIPTION:From TDHHC November 2026 newsletter.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nov-deaf-seniors-luncheon@tdhhc.org
+DTSTAMP:20261101T120000Z
+DTSTART;TZID=America/Chicago:20261112T110000
+DTEND;TZID=America/Chicago:20261112T150000
+SUMMARY:Deaf Seniors Luncheon & Workshop
+LOCATION:Potpourri House\, 3320 Troup Hwy Ste 300\, Tyler\, TX 75701
+DESCRIPTION:Lunch at 11AM at Potpourri House. Workshop at 1PM at TDHHC
+ (1828 ESE Loop 323). RSVP to Elizabeth. From TDHHC November 2026 new
+sletter.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nov-longview-deaf-chat@tdhhc.org
+DTSTAMP:20261101T120000Z
+DTSTART;TZID=America/Chicago:20261113T180000
+DTEND;TZID=America/Chicago:20261113T200000
+SUMMARY:Longview Deaf Chat
+LOCATION:Papacita's\, 305 W Loop 281\, Longview\, TX 75605
+DESCRIPTION:Hosted by East Texas Deaf Association. Questions: text Dap
+ hne Smith 903-571-3491.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nov-santa-gift-shop@tdhhc.org
+DTSTAMP:20261101T120000Z
+DTSTART;TZID=America/Chicago:20261114T110000
+DTEND;TZID=America/Chicago:20261114T143000
+SUMMARY:Deaf Santa's Gift Shop
+LOCATION:TDHHC\, 1828 ESE Loop 323\, Tyler\, TX 75701
+DESCRIPTION:From TDHHC November 2026 newsletter.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nov-asl-games@tdhhc.org
+DTSTAMP:20261101T120000Z
+DTSTART;TZID=America/Chicago:20261117T180000
+DTEND;TZID=America/Chicago:20261117T210000
+SUMMARY:ASL Games (Longview)
+LOCATION:Three Suns Unlimited\, 2147 Gilmer Rd. #101\, Longview\, TX 75
+605
+DESCRIPTION:Free to come and play. From TDHHC November 2026 newsletter.
+URL:https://tdhhc.org/services/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nov-lindale-deaf-chat@tdhhc.org
+DTSTAMP:20261101T120000Z
+DTSTART;TZID=America/Chicago:20261120T180000
+DTEND;TZID=America/Chicago:20261120T200000
+SUMMARY:Lindale Deaf Chat
+LOCATION:Wingstop\, 2553 S Main St Bldg D\, Lindale\, TX 75771
+DESCRIPTION:Hosted by East Texas Deaf Association. Questions: text Dap
+ hne Smith 903-571-3491.
 URL:https://tdhhc.org/services/events.html
 END:VEVENT
 END:VCALENDAR
