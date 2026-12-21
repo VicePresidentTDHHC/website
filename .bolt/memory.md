@@ -13,19 +13,19 @@
 ## Visual design & UX direction
 
 - Hero area is green; homepage primary headline: **"East Texas Resource Center for Deaf, Hard of Hearing, and DeafBlind Communities!"**
-- White rounded announcement box above the headline in hero: bold red "WE HAVE MOVED!" plus new Energy Center address.
+- White rounded announcement box above the headline in hero: bold red "WE HAVE MOVED!" plus new Energy Center address; black background with yellow border for high-contrast readability.
 - Callout styles live in base.css alongside other callout styles.
-- Accessibility is high priority: semantic headings, clear labels, screen-reader-friendly markup; announcement box uses black background with yellow border for high-contrast readability.
-- Homepage previously featured a "KissFist Christmas" holiday event callout; now removed (see Decisions).
+- Accessibility is high priority: semantic headings, clear labels, screen-reader-friendly markup.
+- Holiday event styling fully removed; cleanup includes deleting unused banner CSS when a callout is removed.
 
 ## Decisions, constraints & rationale
 
 - Trailing `!` on main headline per user request; wording/order finalized; preserve exact casing (**DeafBlind**).
 - Org relocated to Energy Center address (**719 West Front St, Suite 100, Tyler TX 75702**); announcement box added per user request.
 - Address update is site-wide: all 12 page footers plus the contact page office details and "Open in Google Maps" link now point to the Energy Center location.
-- Historical event listings on the Events page (Sept/Nov events held at old Loop 323 location) intentionally left unchanged as historical records.
+- Historical event listings on the Events page (Sept/Nov events at old Loop 323 location) intentionally left unchanged as historical records.
 - Newsletter PDFs and calendar file still contain the old address internally; not directly editable, would need regeneration from source. Flagged to user.
-- Holiday (KissFist Christmas) event callout removed from homepage after the event ended, per user request. Events page banner with Zeffy ticket link intentionally left in place; user may decide to remove it.
+- KissFist Christmas holiday callout removed from homepage after the event, per user request; user then confirmed removing the Events page banner too — banner removed along with its now-unused styles. Holiday event cleanup is now complete site-wide.
 - No authoritative `.bolt/prompt` provided; context inferred from turns.
 
 ## Open questions & assumptions
@@ -34,5 +34,4 @@
 - Specific accessibility standards/assistive-tech requirements not yet specified.
 - Whether the moved announcement should appear on other pages is unresolved.
 - Whether historical event listings should also be changed (user offered, no response yet).
-- Whether the Events page holiday banner/Zeffy ticket link should be removed — awaiting user decision.
 - Whether PDFs/calendar will be regenerated to reflect the new address — awaiting user decision.
