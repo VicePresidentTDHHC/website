@@ -775,6 +775,31 @@ summary {
   }
 }
 
+/* ── Move notice (home page hero) ── */
+.move-notice {
+  background: #ffffff;
+  color: #0a1a12;
+  border-radius: var(--radius, 0.625rem);
+  padding: 1.25rem 1.5rem;
+  margin: 0 0 2rem;
+  max-width: 34rem;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+}
+
+.move-notice__title {
+  margin: 0 0 0.35rem;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.03em;
+  color: #b71c1c;
+}
+
+.move-notice__text {
+  margin: 0;
+  line-height: 1.55;
+  font-size: 1rem;
+}
+
 /* ── KissFist Christmas banner (events page) ── */
 .kissfist-banner {
   display: flex;

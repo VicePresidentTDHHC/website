@@ -199,6 +199,16 @@
   text-decoration-thickness: 2px;
 }
 
+[data-theme="hi-contrast"] .move-notice {
+  background: #000000;
+  border: 3px solid #ffeb3b;
+  color: #ffffff;
+}
+
+[data-theme="hi-contrast"] .move-notice__title {
+  color: #ffeb3b;
+}
+
 [data-theme="hi-contrast"] .site-footer a {
   text-decoration: underline;
 }
