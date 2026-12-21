@@ -2,30 +2,31 @@
 
 ## Product intent & audience
 
-- Website for the **East Texas Resource Center**.
-- Serves **Deaf, Hard of Hearing, and DeafBlind communities** in East Texas.
-- Homepage acts as the main entry point/resource landing area.
+- Website for the **East Texas Resource Center**, serving **Deaf, Hard of Hearing, and DeafBlind communities** in East Texas.
+- Homepage is the main entry/resource landing area.
 
 ## Brand personality & voice
 
-- Inclusive, community-focused naming.
-- Uses exact community terms and capitalization: **Deaf**, **Hard of Hearing**, **DeafBlind**.
-- Welcoming tone, reflected by exclamation in the main homepage headline.
+- Inclusive, community-focused; welcoming tone.
+- Exact community terms and capitalization required: **Deaf**, **Hard of Hearing**, **DeafBlind**.
 
 ## Visual design & UX direction
 
-- Main page primary header/headline text: **"East Texas Resource Center for Deaf, Hard of Hearing, and DeafBlind Communities!"**
-- Accessibility should be treated as high priority given the audience, including semantic headings, clear labels, and screen-reader-friendly markup.
+- Hero area is green; homepage has a primary headline: **"East Texas Resource Center for Deaf, Hard of Hearing, and DeafBlind Communities!"**
+- White rounded announcement box sits above the headline in the hero: bold red "WE HAVE MOVED!" plus new address (**719 West Front St, Suite 100, Tyler TX 75702** — Energy Center).
+- Callout styles live in base.css alongside other callout styles.
+- Accessibility is high priority: semantic headings, clear labels, screen-reader-friendly markup, and a high-contrast theme where the announcement box uses black background with yellow border for readability.
 
 ## Decisions, constraints & rationale
 
-- Added trailing `!` to main page header per user request.
-- Headline wording/order finalized as: **"East Texas Resource Center for Deaf, Hard of Hearing, and DeafBlind Communities!"**
-- Preserve exact casing, especially **DeafBlind**.
-- No authoritative `.bolt/prompt` provided yet; context is inferred from this turn only.
+- Added trailing `!` to main headline per user request; wording/order finalized; preserve exact casing (**DeafBlind**).
+- Org has moved to the Energy Center address; announcement box added per user request.
+- Footer still shows old address (1828 ESE Loop 323, Suite LL-14, Tyler TX 75701); user has been asked whether to update it — pending.
+- No authoritative `.bolt/prompt` provided; context inferred from turns.
 
 ## Open questions & assumptions
 
-- Assumes "main page header" means the homepage H1/primary headline.
-- Accessibility standards and assistive-tech requirements are not yet specified.
-- Unclear whether the same header text appears elsewhere and should stay in sync.
+- Assumes "main page heading" means the homepage primary headline.
+- Specific accessibility standards/assistive-tech requirements not yet specified.
+- Whether the moved announcement should appear on other pages is unresolved.
+- Whether footer (and any other old-address references) should be updated is awaiting user confirmation.
