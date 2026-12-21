@@ -3,7 +3,7 @@
 ## Product intent & audience
 
 - Website for the **East Texas Resource Center**, serving **Deaf, Hard of Hearing, and DeafBlind communities** in East Texas.
-- Homepage is the main entry/resource landing area.
+- Homepage is the main entry/resource landing area. Site includes Home, About, Board, Services, Events, Interpreters, Resources, Places of Worship, Donate, Newsletter, Volunteer, and Contact pages.
 
 ## Brand personality & voice
 
@@ -12,16 +12,18 @@
 
 ## Visual design & UX direction
 
-- Hero area is green; homepage has a primary headline: **"East Texas Resource Center for Deaf, Hard of Hearing, and DeafBlind Communities!"**
-- White rounded announcement box sits above the headline in the hero: bold red "WE HAVE MOVED!" plus new address (**719 West Front St, Suite 100, Tyler TX 75702** — Energy Center).
+- Hero area is green; homepage primary headline: **"East Texas Resource Center for Deaf, Hard of Hearing, and DeafBlind Communities!"**
+- White rounded announcement box above the headline in hero: bold red "WE HAVE MOVED!" plus new Energy Center address.
 - Callout styles live in base.css alongside other callout styles.
-- Accessibility is high priority: semantic headings, clear labels, screen-reader-friendly markup, and a high-contrast theme where the announcement box uses black background with yellow border for readability.
+- Accessibility is high priority: semantic headings, clear labels, screen-reader-friendly markup; announcement box uses black background with yellow border for high-contrast readability.
 
 ## Decisions, constraints & rationale
 
-- Added trailing `!` to main headline per user request; wording/order finalized; preserve exact casing (**DeafBlind**).
-- Org has moved to the Energy Center address; announcement box added per user request.
-- Footer still shows old address (1828 ESE Loop 323, Suite LL-14, Tyler TX 75701); user has been asked whether to update it — pending.
+- Trailing `!` on main headline per user request; wording/order finalized; preserve exact casing (**DeafBlind**).
+- Org relocated to Energy Center address (**719 West Front St, Suite 100, Tyler TX 75702**); announcement box added per user request.
+- Address update is site-wide: all 12 page footers plus the contact page office details and "Open in Google Maps" link now point to the Energy Center location.
+- Historical event listings on the Events page (Sept/Nov events held at old Loop 323 location) intentionally left unchanged as historical records.
+- Newsletter PDFs and calendar file still contain the old address internally; not directly editable, would need regeneration from source. Flagged to user.
 - No authoritative `.bolt/prompt` provided; context inferred from turns.
 
 ## Open questions & assumptions
@@ -29,4 +31,5 @@
 - Assumes "main page heading" means the homepage primary headline.
 - Specific accessibility standards/assistive-tech requirements not yet specified.
 - Whether the moved announcement should appear on other pages is unresolved.
-- Whether footer (and any other old-address references) should be updated is awaiting user confirmation.
+- Whether historical event listings should also be changed (user offered, no response yet).
+- Whether PDFs/calendar will be regenerated to reflect the new address — awaiting user decision.
