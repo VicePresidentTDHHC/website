@@ -22,10 +22,12 @@
 
 - Trailing `!` on main headline per user request; wording/order finalized; preserve exact casing (**DeafBlind**).
 - Org relocated to Energy Center address (**719 West Front St, Suite 100, Tyler TX 75702**); announcement box added per user request.
-- Address update is site-wide: all 12 page footers plus the contact page office details and "Open in Google Maps" link now point to the Energy Center location.
-- Historical event listings on the Events page (Sept/Nov events at old Loop 323 location) intentionally left unchanged as historical records.
+- Address update is site-wide: all 12 page footers plus contact page office details and Google Maps link point to the Energy Center location.
+- Historical event listings on Events page (Sept/Nov events at old Loop 323 location) intentionally left unchanged as historical records.
 - Newsletter PDFs and calendar file still contain the old address internally; not directly editable, would need regeneration from source. Flagged to user.
-- KissFist Christmas holiday callout removed from homepage after the event, per user request; user then confirmed removing the Events page banner too — banner removed along with its now-unused styles. Holiday event cleanup is now complete site-wide.
+- Holiday event cleanup complete site-wide (callout, Events banner, and unused styles removed).
+- Site-wide phone update: header contact bar ("Voice" number) on all 12 pages plus the contact page office section now use the new voice number; per user instruction, "Request an Interpreter" info (Interpreter Coordinator's contact card on the Interpreters page) intentionally left unchanged.
+- User has not confirmed whether the Interpreter Coordinator's card should also show the new number; flagged in the last response.
 - No authoritative `.bolt/prompt` provided; context inferred from turns.
 
 ## Open questions & assumptions
@@ -35,3 +37,5 @@
 - Whether the moved announcement should appear on other pages is unresolved.
 - Whether historical event listings should also be changed (user offered, no response yet).
 - Whether PDFs/calendar will be regenerated to reflect the new address — awaiting user decision.
+- Whether the Interpreter Coordinator's contact card on the Interpreters page should also get the new voice number — awaiting user confirmation.
+`
