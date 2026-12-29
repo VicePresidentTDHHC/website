@@ -16,8 +16,10 @@
 - White rounded announcement box above the headline in hero: bold red "WE HAVE MOVED!" plus new Energy Center address; black background with yellow border for high-contrast readability.
 - Callout styles live in base.css alongside other callout styles.
 - Accessibility is high priority: semantic headings, clear labels, screen-reader-friendly markup.
-- On the Interpreters page, the Interpreter Coordinator contact card (Jordyn Babyak, VP/Voice/email) now sits directly above the request form so contact info is seen first.
+- On the Interpreters page, the Interpreter Coordinator contact card sits directly above the request form so contact info is seen first.
 - Holiday event styling fully removed; cleanup includes deleting unused banner CSS when a callout is removed.
+- Interpreter request form is an **embedded external Cognito Forms** form; its internal text/styles can't be changed from site code — form styling edits happen in the Cognito Forms builder.
+- User wants the "If less than 24..." line in the form displayed in red (handled in Cognito Forms editor); site-side alternative offered (red warning note above the form).
 
 ## Decisions, constraints & rationale
 
@@ -28,8 +30,7 @@
 - Newsletter PDFs and calendar file still contain the old address and old email internally; not directly editable, would need regeneration from source. Flagged to user.
 - Holiday event cleanup complete site-wide.
 - Site-wide contact info updates (header contact bar on all 12 pages + contact page office section): new voice phone number and new email (**info@tdhhc.org**, replacing coordinator@tdhhc.org). Email updates also applied to the contact page "Email TDHHC" button and general contact mentions on Volunteer, Events, and Places of Worship pages.
-- Per user instruction, Interpreter Coordinator's (Jordyn Babyak) contact details intentionally left unchanged for both phone and email.
-- Coordinator card moved above the request form on the Interpreters page per user request; card contact details untouched.
+- Per user instruction, Interpreter Coordinator's (Jordyn Babyak) contact details intentionally left unchanged for both phone and email; card contact details untouched.
 
 ## Open questions & assumptions
 
@@ -38,4 +39,5 @@
 - Whether the moved announcement should appear on other pages is unresolved.
 - Whether historical event listings should also be changed (user offered, no response yet).
 - Whether PDFs/calendar will be regenerated to reflect new address/email — awaiting user decision.
-- Whether the Interpreter Coordinator's card contact details should also get the new phone/email — still unconfirmed.
+- Whether the Coordinator card's contact details should also get the new phone/email — still unconfirmed.
+- Whether the "If less than 24..." red text will be done in Cognito Forms, or if the user wants the site-side red warning note alternative instead.
