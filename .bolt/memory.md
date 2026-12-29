@@ -16,10 +16,12 @@
 - White rounded announcement box above the headline in hero: bold red "WE HAVE MOVED!" plus new Energy Center address; black background with yellow border for high-contrast readability.
 - Callout styles live in base.css alongside other callout styles.
 - Accessibility is high priority: semantic headings, clear labels, screen-reader-friendly markup.
+- Button system: green primary button style (as used by "Request an Interpreter") is the consistent styling guide for standalone call-to-action buttons. White/secondary buttons designed for dark hero backgrounds are washed out on light backgrounds — avoid using them outside the hero.
+- Homepage "View all events" and "View the PDF" buttons were corrected from washed-out white style to the green primary style.
 - On the Interpreters page, the Interpreter Coordinator contact card sits directly above the request form so contact info is seen first.
 - Interpreter request form is an **embedded external Cognito Forms** form; its internal text/styles can't be changed from site code — form styling edits happen in the Cognito Forms builder.
 - User wants the "If less than 24..." line in the form displayed in red (handled in Cognito Forms editor); site-side alternative offered (red warning note above the form).
-- Homepage now has a **"Christmas Card Story by Feliciano Financial"** section below the Request interpreter services section, with a **View the PDF** button opening the attached Christmas story PDF in a new tab.
+- Homepage has a **"Christmas Card Story by Feliciano Financial"** section below the Request interpreter services section, with a **View the PDF** button opening the attached Christmas story PDF in a new tab.
 
 ## Decisions, constraints & rationale
 
@@ -32,6 +34,7 @@
 - Site-wide contact info updates (header contact bar on all 12 pages + contact page office section): new voice phone number and new email (**info@tdhhc.org**, replacing coordinator@tdhhc.org). Email updates also applied to the contact page "Email TDHHC" button and general contact mentions on Volunteer, Events, and Places of Worship pages.
 - Per user instruction, Interpreter Coordinator's (Jordyn Babyak) contact details intentionally left unchanged for both phone and email; card contact details untouched.
 - Christmas Card Story section added on homepage per user request with the provided PDF asset.
+- Button consistency fix per user correction: use green primary style as the reference for CTA buttons; low-contrast white-on-white styling was rejected.
 
 ## Open questions & assumptions
 
