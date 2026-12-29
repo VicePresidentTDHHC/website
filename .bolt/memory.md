@@ -3,7 +3,7 @@
 ## Product intent & audience
 
 - Website for the **East Texas Resource Center**, serving **Deaf, Hard of Hearing, and DeafBlind communities** in East Texas.
-- Homepage is the main entry/resource landing area. Site includes Home, About, Board, Services, Events, Interpreters, Resources, Places of Worship, Donate, Newsletter, Volunteer, and Contact pages.
+- Homepage is the main entry/resource landing area. Site includes Home, About, Board, Services, Events, Interpreters, Resources, Places of Worship, Donate, Newsletter, Volunteer, and Contact pages (12 pages total).
 
 ## Brand personality & voice
 
@@ -24,10 +24,11 @@
 - Org relocated to Energy Center address (**719 West Front St, Suite 100, Tyler TX 75702**); announcement box added per user request.
 - Address update is site-wide: all 12 page footers plus contact page office details and Google Maps link point to the Energy Center location.
 - Historical event listings on Events page (Sept/Nov events at old Loop 323 location) intentionally left unchanged as historical records.
-- Newsletter PDFs and calendar file still contain the old address internally; not directly editable, would need regeneration from source. Flagged to user.
-- Holiday event cleanup complete site-wide (callout, Events banner, and unused styles removed).
-- Site-wide phone update: header contact bar ("Voice" number) on all 12 pages plus the contact page office section now use the new voice number; per user instruction, "Request an Interpreter" info (Interpreter Coordinator's contact card on the Interpreters page) intentionally left unchanged.
-- User has not confirmed whether the Interpreter Coordinator's card should also show the new number; flagged in the last response.
+- Newsletter PDFs and calendar file still contain the old address and old email internally; not directly editable, would need regeneration from source. Flagged to user.
+- Holiday event cleanup complete site-wide.
+- Site-wide contact info updates (header contact bar on all 12 pages + contact page office section): new voice phone number and new email (**info@tdhhc.org**, replacing coordinator@tdhhc.org). Email updates also applied to the contact page "Email TDHHC" button and general contact mentions on Volunteer, Events, and Places of Worship pages.
+- Per user instruction, "Request an Interpreter" info (Interpreter Coordinator's contact card on the Interpreters page) intentionally left unchanged for both phone and email.
+- User has not confirmed whether the Interpreter Coordinator's card should also show the new contact info; flagged.
 - No authoritative `.bolt/prompt` provided; context inferred from turns.
 
 ## Open questions & assumptions
@@ -36,6 +37,5 @@
 - Specific accessibility standards/assistive-tech requirements not yet specified.
 - Whether the moved announcement should appear on other pages is unresolved.
 - Whether historical event listings should also be changed (user offered, no response yet).
-- Whether PDFs/calendar will be regenerated to reflect the new address — awaiting user decision.
-- Whether the Interpreter Coordinator's contact card on the Interpreters page should also get the new voice number — awaiting user confirmation.
-`
+- Whether PDFs/calendar will be regenerated to reflect new address/email — awaiting user decision.
+- Whether the Interpreter Coordinator's contact card should also get the new phone/email — awaiting user confirmation.
