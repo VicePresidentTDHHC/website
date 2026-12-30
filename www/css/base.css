@@ -308,6 +308,21 @@ main {
   z-index: 1;
 }
 
+/* Experiment: right-aligned hero content */
+.hero__inner--right {
+  text-align: right;
+}
+
+.hero__inner--right h1,
+.hero__inner--right .lead,
+.hero__inner--right .move-notice {
+  margin-left: auto;
+}
+
+.hero__inner--right .btn-row {
+  justify-content: flex-end;
+}
+
 .hero h1 {
   max-width: var(--hero-title-width);
   color: var(--hero-text);
