@@ -199,6 +199,10 @@
   text-decoration-thickness: 2px;
 }
 
+[data-theme="hi-contrast"] .hero__watermark {
+  display: none;
+}
+
 [data-theme="hi-contrast"] .move-notice {
   background: #000000;
   border: 3px solid #ffeb3b;
