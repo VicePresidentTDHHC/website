@@ -197,7 +197,6 @@ summary:focus-visible {
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: var(--color-chrome-muted);
-  white-space: nowrap;
 }
 
 .logo img {
@@ -801,9 +800,6 @@ summary {
     height: calc(var(--logo-height) * 0.72);
   }
 
-  .logo__tagline {
-    display: none;
-  }
 }
 
 /* ── Move notice (home page hero) ── */
