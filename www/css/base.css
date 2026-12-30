@@ -308,19 +308,19 @@ main {
   z-index: 1;
 }
 
-/* Experiment: centered hero content */
-.hero__inner--right {
+/* Centered hero content (home page) */
+.hero__inner--centered {
   text-align: center;
 }
 
-.hero__inner--right h1,
-.hero__inner--right .lead,
-.hero__inner--right .move-notice {
+.hero__inner--centered h1,
+.hero__inner--centered .lead,
+.hero__inner--centered .move-notice {
   margin-left: auto;
   margin-right: auto;
 }
 
-.hero__inner--right .btn-row {
+.hero__inner--centered .btn-row {
   justify-content: center;
 }
 
